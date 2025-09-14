@@ -1,0 +1,20 @@
+[
+  {
+    "id": "584dee0c-1d3d-4ce4-b602-136aa983aaef",
+    "name": "FOOD",
+    "description": "PAPA",
+    "category": "FOOD",
+    "price": "12",
+    "quantity": 19,
+    "image": "https://www.reddit.com/media?url=https%3A%2F%2Fi.redd.it%2Fgwpl0oc2jd231.jpg"
+  },
+  {
+    "id": "1a3b235f-f198-438c-983e-4a149d2d39bb",
+    "name": "food",
+    "description": "food",
+    "category": "foo",
+    "price": "12",
+    "quantity": "12",
+    "image": "https://www.pexels.com/photo/pepperoni-pizza-on-brown-wooden-board-825661/"
+  }
+]

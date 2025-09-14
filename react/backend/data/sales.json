@@ -1,0 +1,26 @@
+[
+  {
+    "id": "927df6bd-53c7-413f-83d3-7cbdb1a8f25b",
+    "productId": "prod-1",
+    "quantity": 1,
+    "customerId": "1",
+    "total": 0,
+    "date": "2025-09-07T16:22:06.600Z"
+  },
+  {
+    "id": "966aa9ea-535e-4298-b9a3-6865cc519bcd",
+    "productId": "prod-1",
+    "quantity": 1,
+    "customerId": "1",
+    "total": 0.22,
+    "date": "2025-09-07T16:22:44.202Z"
+  },
+  {
+    "id": "a02b98c6-6fd5-4af3-a3a0-35878a2111b9",
+    "productId": "584dee0c-1d3d-4ce4-b602-136aa983aaef",
+    "quantity": 1,
+    "customerId": null,
+    "total": -0.05,
+    "date": "2025-09-14T16:13:49.015Z"
+  }
+]

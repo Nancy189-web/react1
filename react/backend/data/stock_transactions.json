@@ -1,0 +1,26 @@
+[
+  {
+    "id": "749fe67b-9579-433e-a35f-10eca81ab959",
+    "productId": "96319bc8-bfba-4f69-b429-6ab0e8067b33",
+    "change": 900,
+    "type": "manual",
+    "note": "adjustment",
+    "date": "2025-09-11T13:21:38.145Z"
+  },
+  {
+    "id": "3a857346-74c7-48f4-926d-2864afca15a2",
+    "productId": "96319bc8-bfba-4f69-b429-6ab0e8067b33",
+    "change": 800,
+    "type": "manual",
+    "note": "adjustment",
+    "date": "2025-09-11T13:21:49.568Z"
+  },
+  {
+    "id": "36502a1e-4ba4-43fd-a4b4-670580325a12",
+    "productId": "96319bc8-bfba-4f69-b429-6ab0e8067b33",
+    "change": 79988,
+    "type": "manual",
+    "note": "adjustment",
+    "date": "2025-09-11T13:22:00.453Z"
+  }
+]
